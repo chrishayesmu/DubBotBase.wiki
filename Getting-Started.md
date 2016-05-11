@@ -51,7 +51,7 @@ Everything should be defined in your JSON configuration file, under the `DubBotB
 }
 ```
 
-Note that these are not the only allowed configuration keys, they're just the only ones required by the framework. You can add any additional keys you want, and they'll be made available to your bot as part of the config object passed around. However, any config key in the `DubBotBase` namespace is reserved, and if you add keys which conflict with this, you may find your bot not working or behaving strangely in future versions. You can find an up-to-date [[list of configuration keys here|Config options]].
+Note that these are not the only allowed configuration keys, they're just the only ones required by the framework. You can add any additional keys you want, and they'll be made available to your bot as part of the config object passed around. However, any config key in the `DubBotBase` namespace is reserved, and if you add keys which conflict with this, you may find your bot not working or behaving strangely in future versions. You can find an up-to-date [[list of configuration keys here|Configuration]].
 
 At this point, you've set up enough to run the bot. Just run your `src/main.js` file and watch the bot get going.
 
@@ -62,6 +62,6 @@ At this point, you've set up enough to run the bot. Just run your `src/main.js` 
 Functionality in DubBotBase is automatically picked up based on files in the following directories:
 
 * [[commands|Commands]]: Modules in here expose commands which dubtrack.fm users in your room can take advantage of.
-* [[event_listeners|Event listeners]]: Modules in here listen to events emitted by the dubtrack.fm framework, and take som action in response. They tend to update global state, store info in a database, or talk to your room's users, but there's no limit to what they can do.
+* [[event_listeners|Event listeners]]: Modules in here listen to events emitted by the dubtrack.fm framework, and take some action in response. They tend to update global state, store info in a database, or talk to your room's users, but there's no limit to what they can do.
 
 As with the `config/` directory, `commands/` and `event_listeners/` are looked for automatically relative to the base directory you provide when starting up the bot.
