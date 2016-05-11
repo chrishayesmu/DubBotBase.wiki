@@ -33,11 +33,11 @@ For example, the following files are acceptable:
 }
 ```
 
-However, if you changed `key2` to `key` in the second file, then when you tried to read that value at runtime, you might see either `value` or `value2`, based on which file happened to load first.
+However, if you changed <code>key2</code> to <code>key</code> in the second file, then when you tried to read that value at runtime, you might see either <code>value</code> or <code>value2</code>, based on which file happened to load first.
 
 = Framework-level keys =
 
-Each of these config keys is supported within the `DubBotBase` namespace, and can modify framework-level behavior.
+Each of these config keys is supported within the <code>DubBotBase</code> namespace, and can modify framework-level behavior.
 
 == botEmail ==
 
