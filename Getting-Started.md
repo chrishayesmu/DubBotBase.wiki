@@ -1,3 +1,5 @@
+It is recommended that you look at or fork the example project at [DubBotBaseExample](https://github.com/chrishayesmu/DubBotBaseExample) while following this wiki.
+
 ## Step 1: NPM setup ##
 
 In your `package.json` file, add dubbotbase to your dependencies section:
@@ -12,7 +14,7 @@ In your `package.json` file, add dubbotbase to your dependencies section:
 }
 ```
 
-..and then run `npm install`.
+..and then run `npm install`. (But please, pick a real version and don't use <code>*</code>.)
 
 ## Step 2: Create your entry point file ##
 
@@ -26,24 +28,26 @@ DubBotBase.start(__dirname + "/..");
 
 The above code will start the bot and tell it which directory should be considered the root directory for your bot. This impacts where it will look for other modules to automatically load for functionality, as well as where the bot will look for configuration files.
 
-Running this code will fail right now; we need to finish setup first.
+Running this code will fail right now; we need to add some configuration first.
 
 ## Step 3: Set up your configuration ##
 
-The base functionality in DubBotBase is configuration-driven. Configuration is automatically read from the <code>config/</code> directory, which should be located in the root directory specified by your <code>main.js</code>. There are only three required pieces of configuration. The optional configuration is the only one which is intended to be stored in NPM's config; everything else is stored in a JSON file. The configuration keys are:
+The base functionality in DubBotBase is configuration-driven. Configuration is automatically read from the `config/` directory, which should be located in the root directory specified by your `main.js`. There are only three required configuration keys:
 
-* `pbb_config_file`: This is the optional, NPM-only key. You can define this key in your package.json under config, or by using `npm config set ...`. This key tells PlugBotBase where to find your main JSON configuration file. You can supply an absolute or a relative path; if relative, it will be treated as being relative to the directory which contains your package.json file. If not set, the default is "config.json".
-* `pbb_bot_email`: This is the email address your bot uses to log in to plug.dj. Facebook logins are not supported.
-* `pbb_bot_password`: This is the password your bot uses to log in to plug.dj.
-* `pbb_room_url`: This is the name of the room you want your bot to connect to, though "room" is not entirely accurate. When you join a plug.dj room, the URL looks like `https://plug.dj/someroomname`. It is the `someroomname` which you should supply here. Room names can change, but this part of the URL never will.
+* `botEmail`: This is the email address your bot uses to log in to dubtrack.fm. Only email login is supported.
+* `botPassword`: This is the password your bot uses to log in to dubtrack.fm.
+* `roomName`: This is the name of the room you want your bot to connect to, though "room" is not entirely accurate. When you join a dubtrack.fm room, the URL looks like `https://dubtrack.fm/some-room-name`. It is the `some-room-name` which you should supply here. Room names can change, but this part of the URL never will.
 
-Everything except `pbb_config_file` should be defined in your JSON configuration file, as top-level elements:
+Everything should be defined in your JSON configuration file, under the `DubBotBase` namespace:
 
-```
+```json
 {
-    "pbb_bot_email" : "mybotemail@gmail.com",
-    "pbb_bot_password" : "mypassword",
-    "pbb_room_url" : "someroomname"
+    "DubBotBase":
+    {
+        "botEmail" : "mybotemail@gmail.com",
+        "botPassword" : "mypassword",
+        "roomName" : "some-room-name"
+    }
 }
 ```
 
