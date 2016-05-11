@@ -1,4 +1,4 @@
-# How it works
+= How it works =
 
 Configuration exists in one or more JSON files, which should be stored in the `config/` directory (or any subdirectory) relative to your bot's directory root. You can define configuration both for `DubBotBase`, which will modify the framework's behavior, and for your own specific bot functionality.
 
