@@ -50,7 +50,7 @@ Each of these config keys is supported within the <code>DubBotBase</code> namesp
 | False
 |}
 
-Controls whether or not user commands are case sensitive. If false, "!command" and "!COMMAND" both work the same, as do any mixed-case variants of the input. If true, the command entered in chat must exactly match the case of the trigger specified in the command code.
+Controls whether or not user commands are case sensitive. If false, <code>!command</code> and <code>!COMMAND</code> both work the same, as do any mixed-case variants of the input. If true, the command entered in chat must exactly match the case of the trigger specified in the command code.
 
 == botEmail ==
 
