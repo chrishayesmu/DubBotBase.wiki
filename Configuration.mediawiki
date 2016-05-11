@@ -39,7 +39,7 @@ However, if you changed `key2` to `key` in the second file, then when you tried 
 
 Each of these config keys is supported within the `DubBotBase` namespace, and can modify framework-level behavior.
 
-=== botEmail ===
+== botEmail ==
 
 {|
 |-
@@ -52,7 +52,7 @@ Each of these config keys is supported within the `DubBotBase` namespace, and ca
 
 Sets the email address used by the bot to log in to dubtrack.fm. The application will not start without this value set. No validation is performed on this value to decide whether it looks like an email address, so double check it.
 
-=== botPassword ===
+== botPassword ==
 
 {|
 |-
@@ -65,7 +65,7 @@ Sets the email address used by the bot to log in to dubtrack.fm. The application
 
 Sets the password used by the bot to log in to dubtrack.fm. The application will not start without this value set. '''Do not commit this to source control.'''
 
-=== isConfigImmutable ===
+== isConfigImmutable ==
 
 {|
 |-
@@ -78,7 +78,7 @@ Sets the password used by the bot to log in to dubtrack.fm. The application will
 
 Whether the config object ought to be frozen and made immutable after all of the configuration is read in. It's recommended to leave this as true unless you have good reason to change it (e.g., your bot exposes an interface for configuration at runtime). Making configuration immutable can make your application's behavior simpler to understand and debug.
 
-=== logAllEvents ===
+== logAllEvents ==
 
 {|
 |-
@@ -93,7 +93,7 @@ If set to true, DubBotBase will log raw input data for all of the events it sees
 
 Note that you will still only see data for events supported by [DubAPI](https://github.com/anjanms/DubAPI), so it's not guaranteed you'll see everything possible here.
 
-=== pbb_room_url ===
+== roomName ==
 
 {|
 |-
@@ -104,4 +104,4 @@ Note that you will still only see data for events supported by [DubAPI](https://
 | String
 |}
 
-The room that the bot will log into after booting up. If the URL to your room is "https://plug.dj/MySpecialRoom", then the value here should be "MySpecialRoom".
+The room that the bot will log into after booting up. If the URL to your room is "https://dubtrack.fm/join/my-room", then the value here should be "my-room".
