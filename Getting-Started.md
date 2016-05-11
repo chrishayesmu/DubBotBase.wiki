@@ -19,7 +19,7 @@ In your `package.json` file, add dubbotbase to your dependencies section:
 The next step is to create a file that starts up the bot. This is extremely simple with DubBotBase. You can add the following code in a file located at <code>src/main.js</code>:
 
 ```javascript
-var DubBotBase = require("dubbotbase);
+var DubBotBase = require("dubbotbase");
 
 DubBotBase.start(__dirname + "/..");
 ```
